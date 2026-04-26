@@ -1,0 +1,7 @@
+{
+  "name": "Emoji Rain ",
+  "description": "Interactive emoji rain with hand gestures and body collision using MediaPipe and Matter.js",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
